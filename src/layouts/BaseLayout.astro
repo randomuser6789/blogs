@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
-const pageTitle = title ? `${title} — Blog` : 'Blog';
+const pageTitle = title ? `${title} — Blogs` : 'Blogs';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -34,7 +34,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="navbar container">
-        <a href={import.meta.env.BASE_URL} class="nav-logo">Blog</a>
+        <a href={import.meta.env.BASE_URL} class="nav-logo">Blogs</a>
       </div>
     </header>
     <main id="main-content" class="site-main" tabindex="-1">
